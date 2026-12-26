@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Catálogo de Maquetas Inmobiliarias</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #f4f5f7;
+      color: #1f2937;
+      display: flex;
+      min-height: 100vh;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+    }
+    .box {
+      max-width: 480px;
+      width: 100%;
+      background: #fff;
+      padding: 2rem;
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+      text-align: center;
+    }
+    h1 { margin: 0 0 0.5rem; font-size: 1.5rem; }
+    p { margin: 0 0 1.5rem; color: #6b7280; font-size: 0.95rem; }
+    .links { display: grid; gap: 0.85rem; }
+    a {
+      display: block;
+      padding: 1rem;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 700;
+      color: #fff;
+      transition: opacity 0.2s;
+    }
+    a:hover { opacity: 0.9; }
+    .hogar { background: #2c4a3e; }
+    .inversion { background: #0f223d; }
+    .terreno { background: #5c4033; }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1>Maquetas Inmobiliarias</h1>
+    <p>Selecciona un modelo para ver la demostración:</p>
+    <div class="links">
+      <a class="hogar" href="./modelo-hogar/">1. Modelo Hogar (Familias)</a>
+      <a class="inversion" href="./modelo-inversion/">2. Modelo Inversión (Rentabilidad)</a>
+      <a class="terreno" href="./modelo-terreno/">3. Modelo Terreno (Parcelas y campos)</a>
+    </div>
+  </div>
+</body>
+</html>
